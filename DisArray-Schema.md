@@ -1,0 +1,99 @@
+Minimal Viable Product Features
+1. Servers
+2. Channels within servers
+3. Live Chat
+4. Direct Messaging via private servers
+
+
+| Users                 | Data Type     | Details                   |
+| --------------------- |:-------------:| -------------------------:|
+| `id`                  | integer       | not null, primary key     |
+| `username`            | string        | not null, indexed, unique |
+| `email`               | string        | not null, indexed, unique |
+| `password_digest`     | string        | not null                  |
+| `session_token`       | string        | not null, indexed, unique |
+| `created_at`          | datetime      | not null                  |
+| `updated_at`          | datetime      | not null                  |
+
+- index on `username, unique: true`
+- index on `email, unique: true`
+- index on `session_token, unique: true`
+
+
+
+| servers               | Data Type     | Details                        |
+| --------------------- |:-------------:| ------------------------------:|
+| `id`                  | integer       | not null, primary key          |
+| `administrator_id`    | integer       | not null, foreign key, indexed |
+| `channel_id`          | integer       | not null, foreign key, indexed |
+| `user_id`             | integer       | not null, foreign key, indexed |
+| `created_at`          | datetime      | not null                       |
+| `updated_at`          | datetime      | not null                       |
+
+- administrator_id references users
+- index on administrator_id
+- channel_id references channels
+- index on channel_id
+- user_id references users
+- index on user_id
+
+
+| channels              | Data Type     | Details                        |
+| --------------------- |:-------------:| ------------------------------:|
+| `id`                  | integer       | not null, primary key          |
+| `administrator_id`    | integer       | not null, foreign key, indexed |
+| `user_id`             | integer       | not null, foreign key, indexed |
+| `created_at`          | datetime      | not null                       |
+| `updated_at`          | datetime      | not null                       |
+
+- administrator_id references users
+- index on administrator_id
+- user_id references users
+- index on user_id
+
+
+| server messages       | Data Type     | Details                        |
+| --------------------- |:-------------:| ------------------------------:|
+| `id`                  | integer       | not null, primary key          |
+| `administrator_id`    | integer       | not null, foreign key, indexed |
+| `channel_id`          | integer       | not null, foreign key, indexed |
+| `user_id`             | integer       | not null, foreign key, indexed |
+| `created_at`          | datetime      | not null                       |
+| `updated_at`          | datetime      | not null                       |
+
+- administrator_id references users
+- index on administrator_id
+- channel_id references channels
+- index on channel_id
+- user_id references users
+- index on user_id
+
+
+| channel messages      | Data Type     | Details                        |
+| --------------------- |:-------------:| ------------------------------:|
+| `id`                  | integer       | not null, primary key          |
+| `administrator_id`    | integer       | not null, foreign key, indexed |
+| `channel_id`          | integer       | not null, foreign key, indexed |
+| `user_id`             | integer       | not null, foreign key, indexed |
+| `created_at`          | datetime      | not null                       |
+| `updated_at`          | datetime      | not null                       |
+
+- administrator_id references users
+- index on administrator_id
+- channel_id references channels
+- index on channel_id
+- user_id references users
+- index on user_id
+
+| private messages      | Data Type     | Details                        |
+| --------------------- |:-------------:| ------------------------------:|
+| `id`                  | integer       | not null, primary key          |
+| `receiver_id`         | integer       | not null, foreign key, indexed |
+| `sender_id`           | integer       | not null, foreign key, indexed |
+| `created_at`          | datetime      | not null                       |
+| `updated_at`          | datetime      | not null                       |
+
+- receiver_id references users
+- index on receiver_id
+- sender_id references users
+- index on sender_id
