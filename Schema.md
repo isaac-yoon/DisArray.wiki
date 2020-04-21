@@ -6,6 +6,7 @@
 3. Live Chat
 4. Direct Messaging via private servers
 
+
 # Users
 | Users                 | Data Type     | Details                   |
 | --------------------- |:-------------:| -------------------------:|
@@ -35,10 +36,8 @@
 
 - administrator_id references users
 - index on administrator_id
-
 - channel_id references channels
 - index on channel_id
-
 - user_id references users
 - index on user_id
 
@@ -52,53 +51,36 @@
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
-- administrator_id references users
-- index on administrator_id
+-administrator_id references users
+-index on administrator_id
 
-- user_id references users
-- index on user_id
+-user_id references users
+-index on user_id
 
-# Server messages
-| server messages       | Data Type     | Details                        |
-| --------------------- |:-------------:| ------------------------------:|
-| `id`                  | integer       | not null, primary key          |
-| `body`                | text          | not null                       |
-| `administrator_id`    | integer       | not null, foreign key, indexed |
-| `channel_id`          | integer       | not null, foreign key, indexed |
-| `user_id`             | integer       | not null, foreign key, indexed |
-| `created_at`          | datetime      | not null                       |
-| `updated_at`          | datetime      | not null                       |
 
-- administrator_id references users
-- index on administrator_id
-
-- channel_id references channels
-- index on channel_id
-
-- user_id references users
-- index on user_id
-
-# Channel messages
+# Channel Messages
 | channel messages      | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
 | `body`                | text          | not null                       |
+| `author_id`           | integer       | not null, foreign key, indexed |
 | `administrator_id`    | integer       | not null, foreign key, indexed |
 | `channel_id`          | integer       | not null, foreign key, indexed |
 | `user_id`             | integer       | not null, foreign key, indexed |
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
-- administrator_id references users
-- index on administrator_id
+-author_id references users
+-index on author_id
+-administrator_id references users
+-index on administrator_id
+-channel_id references channels
+-index on channel_id
+-user_id references users
+-index on user_id
 
-- channel_id references channels
-- index on channel_id
 
-- user_id references users
-- index on user_id
-
-# Private messages
+# Private Messages
 | private messages      | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
@@ -110,6 +92,5 @@
 
 - receiver_id references users
 - index on receiver_id
-
 - sender_id references users
 - index on sender_id
