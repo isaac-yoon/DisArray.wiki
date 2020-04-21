@@ -1,2 +1,2 @@
-Welcome to the Dissension wiki!
-Dissension is a clone of Discord, a popular voice messaging app.
+Welcome to the DisArray wiki!
+DisArray is a clone of Discord, a popular voice messaging app.
