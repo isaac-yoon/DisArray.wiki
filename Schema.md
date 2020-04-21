@@ -28,12 +28,15 @@
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
 | `server_name`         | string        | not null                       |
+| `owner_id`            | integer       | not null, foreign key, indexed |
 | `administrator_id`    | integer       | not null, foreign key, indexed |
 | `channel_id`          | integer       | not null, foreign key, indexed |
 | `user_id`             | integer       | not null, foreign key, indexed |
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
+- owner_id references users
+- index on owner_id
 - administrator_id references users
 - index on administrator_id
 - channel_id references channels
