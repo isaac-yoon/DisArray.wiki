@@ -1,12 +1,12 @@
-#DisArray
+# DisArray
 
-#Minimal Viable Product Features
+# Minimal Viable Product Features
 1. Servers
 2. Channels within servers
 3. Live Chat
 4. Direct Messaging via private servers
 
-#Users
+# Users
 | Users                 | Data Type     | Details                   |
 | --------------------- |:-------------:| -------------------------:|
 | `id`                  | integer       | not null, primary key     |
@@ -22,7 +22,7 @@
 - index on `session_token, unique: true`
 
 
-#Servers
+# Servers
 | servers               | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
@@ -39,7 +39,7 @@
 - user_id references users
 - index on user_id
 
-#Channels
+# Channels
 | channels              | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
@@ -53,7 +53,7 @@
 - user_id references users
 - index on user_id
 
-#Server messages
+# Server messages
 | server messages       | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
@@ -70,7 +70,7 @@
 - user_id references users
 - index on user_id
 
-#Channel messages
+# Channel messages
 | channel messages      | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
@@ -87,7 +87,7 @@
 - user_id references users
 - index on user_id
 
-#Private messages
+# Private messages
 | private messages      | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
