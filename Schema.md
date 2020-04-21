@@ -26,6 +26,7 @@
 | servers               | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
+| `server_name`         | string        | not null                       |
 | `administrator_id`    | integer       | not null, foreign key, indexed |
 | `channel_id`          | integer       | not null, foreign key, indexed |
 | `user_id`             | integer       | not null, foreign key, indexed |
@@ -34,8 +35,10 @@
 
 - administrator_id references users
 - index on administrator_id
+
 - channel_id references channels
 - index on channel_id
+
 - user_id references users
 - index on user_id
 
@@ -43,6 +46,7 @@
 | channels              | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
+| `channel_name`        | string        | not null                       |
 | `administrator_id`    | integer       | not null, foreign key, indexed |
 | `user_id`             | integer       | not null, foreign key, indexed |
 | `created_at`          | datetime      | not null                       |
@@ -50,6 +54,7 @@
 
 - administrator_id references users
 - index on administrator_id
+
 - user_id references users
 - index on user_id
 
@@ -57,6 +62,7 @@
 | server messages       | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
+| `body`                | text          | not null                       |
 | `administrator_id`    | integer       | not null, foreign key, indexed |
 | `channel_id`          | integer       | not null, foreign key, indexed |
 | `user_id`             | integer       | not null, foreign key, indexed |
@@ -65,8 +71,10 @@
 
 - administrator_id references users
 - index on administrator_id
+
 - channel_id references channels
 - index on channel_id
+
 - user_id references users
 - index on user_id
 
@@ -74,6 +82,7 @@
 | channel messages      | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
+| `body`                | text          | not null                       |
 | `administrator_id`    | integer       | not null, foreign key, indexed |
 | `channel_id`          | integer       | not null, foreign key, indexed |
 | `user_id`             | integer       | not null, foreign key, indexed |
@@ -82,8 +91,10 @@
 
 - administrator_id references users
 - index on administrator_id
+
 - channel_id references channels
 - index on channel_id
+
 - user_id references users
 - index on user_id
 
@@ -91,6 +102,7 @@
 | private messages      | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
+| `body`                | text          | not null                       |
 | `receiver_id`         | integer       | not null, foreign key, indexed |
 | `sender_id`           | integer       | not null, foreign key, indexed |
 | `created_at`          | datetime      | not null                       |
@@ -98,5 +110,6 @@
 
 - receiver_id references users
 - index on receiver_id
+
 - sender_id references users
 - index on sender_id
