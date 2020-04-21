@@ -35,14 +35,14 @@
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
-- owner_id references users
-- index on owner_id
-- administrator_id references users
-- index on administrator_id
-- channel_id references channels
-- index on channel_id
-- user_id references users
-- index on user_id
+- `owner_id` references `users`
+- index on `owner_id`
+- `administrator_id` references `users`
+- index on `administrator_id`
+- `channel_id` references `channels`
+- index on `channel_id`
+- `user_id` references `users`
+- index on `user_id`
 
 # Channels
 | channels              | Data Type     | Details                        |
@@ -54,11 +54,11 @@
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
-- administrator_id references users
-- index on administrator_id
+- `administrator_id` references `users`
+- index on `administrator_id`
 
-- user_id references users
-- index on user_id
+- `user_id` references `users`
+- index on `user_id`
 
 
 # Channel Messages
@@ -73,14 +73,14 @@
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
-- author_id references users
-- index on author_id
-- administrator_id references users
-- index on administrator_id
-- channel_id references channels
-- index on channel_id
-- user_id references users
-- index on user_id
+- `author_id` references `users`
+- index on `author_id`
+- `administrator_id` references `users`
+- index on `administrator_id`
+- `channel_id` references `channels`
+- index on `channel_id`
+- `user_id` references `users`
+- index on `user_id`
 
 
 # Private Messages
@@ -93,7 +93,7 @@
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
-- receiver_id references users
-- index on receiver_id
-- sender_id references users
-- index on sender_id
+- `receiver_id` references `users`
+- index on `receiver_id`
+- `sender_id` references `users`
+- index on `sender_id`
