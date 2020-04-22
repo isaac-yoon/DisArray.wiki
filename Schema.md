@@ -7,7 +7,7 @@
 4. Direct Messaging via private servers
 
 
-# Users
+# users
 | Column Name           | Data Type     | Details                   |
 | --------------------- |:-------------:| -------------------------:|
 | `id`                  | integer       | not null, primary key     |
@@ -23,7 +23,7 @@
 - index on `session_token, unique: true`
 
 
-# Servers
+# servers
 | Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
@@ -44,7 +44,7 @@
 - `user_id` references `users`
 - index on `user_id`
 
-# Channels
+# channels
 | Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
@@ -65,7 +65,7 @@
 - index on `user_id`
 
 
-# Channel Messages
+# channel messages
 | Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
@@ -87,7 +87,7 @@
 - index on `user_id`
 
 
-# Private Messages
+# private messages
 | Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
