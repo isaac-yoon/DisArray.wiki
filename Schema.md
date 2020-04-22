@@ -49,6 +49,7 @@
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
 | `channel_name`        | string        | not null                       |
+| `server_id`           | integer       | not null, foreign key, indexed |
 | `owner_id`            | integer       | not null, foreign key, indexed |
 | `administrator_id`    | integer       | not null, foreign key, indexed |
 | `created_at`          | datetime      | not null                       |
@@ -62,6 +63,13 @@
 
 - `user_id` references `users`
 - index on `user_id`
+
+
+# joins table between `channels` and `users`
+| Column Name           | Data Type     | Details                        |
+| --------------------- |:-------------:| ------------------------------:|
+| `user_id`             | integer       | not null, foreign key          |
+| `channel_id`          | integer       | not null, foreign key          |
 
 
 # channel messages
