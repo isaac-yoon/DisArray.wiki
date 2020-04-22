@@ -69,7 +69,7 @@
 | `id`                   | integer       | not null, primary key          |
 | `user_id`              | integer       | not null, foreign key          |
 | `memberable_id`        | integer       | not null, foreign key          |
-| `memberable_type`      | integer       | not null, foreign key          |
+| `memberable_type`      | string        | not null, foreign key          |
 | `admin`                | boolean       | not null                       |
 
 # channel messages
