@@ -1,5 +1,5 @@
 ```javascript
-{
+const state = {
 	entities: {
 		users: {
       1: {
