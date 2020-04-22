@@ -65,13 +65,14 @@
 - index on `user_id`
 
 
-# joins table between `channels` and `users`
-| Column Name           | Data Type     | Details                        |
-| --------------------- |:-------------:| ------------------------------:|
-| `id`                  | integer       | not null, primary key          |
-| `user_id`             | integer       | not null, foreign key          |
-| `channel_id`          | integer       | not null, foreign key          |
-
+# members polymorphic associations
+| Column Name            | Data Type     | Details                        |
+| ---------------------- |:-------------:| ------------------------------:|
+| `id`                   | integer       | not null, primary key          |
+| `user_id`              | integer       | not null, foreign key          |
+| `memberable_id`        | integer       | not null, foreign key          |
+| `memberable_type`      | integer       | not null, foreign key          |
+| `admin`                | boolean       | not null                       |
 
 # channel messages
 | Column Name           | Data Type     | Details                        |
