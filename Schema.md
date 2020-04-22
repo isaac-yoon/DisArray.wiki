@@ -51,7 +51,6 @@
 | `channel_name`        | string        | not null                       |
 | `owner_id`            | integer       | not null, foreign key, indexed |
 | `administrator_id`    | integer       | not null, foreign key, indexed |
-| `user_id`             | integer       | not null, foreign key, indexed |
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
@@ -71,7 +70,6 @@
 | `id`                  | integer       | not null, primary key          |
 | `body`                | text          | not null                       |
 | `author_id`           | integer       | not null, foreign key, indexed |
-| `administrator_id`    | integer       | not null, foreign key, indexed |
 | `channel_id`          | integer       | not null, foreign key, indexed |
 | `user_id`             | integer       | not null, foreign key, indexed |
 | `created_at`          | datetime      | not null                       |
