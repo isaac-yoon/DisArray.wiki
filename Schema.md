@@ -8,7 +8,7 @@
 
 
 # Users
-| Users                 | Data Type     | Details                   |
+| Column Name           | Data Type     | Details                   |
 | --------------------- |:-------------:| -------------------------:|
 | `id`                  | integer       | not null, primary key     |
 | `username`            | string        | not null, indexed, unique |
@@ -24,7 +24,7 @@
 
 
 # Servers
-| servers               | Data Type     | Details                        |
+| Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
 | `server_name`         | string        | not null                       |
@@ -45,7 +45,7 @@
 - index on `user_id`
 
 # Channels
-| channels              | Data Type     | Details                        |
+| Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
 | `channel_name`        | string        | not null                       |
@@ -66,7 +66,7 @@
 
 
 # Channel Messages
-| channel messages      | Data Type     | Details                        |
+| Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
 | `body`                | text          | not null                       |
@@ -88,7 +88,7 @@
 
 
 # Private Messages
-| private messages      | Data Type     | Details                        |
+| Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
 | `body`                | text          | not null                       |
