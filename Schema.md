@@ -29,18 +29,13 @@
 | `id`                  | integer       | not null, primary key          |
 | `server_name`         | string        | not null                       |
 | `owner_id`            | integer       | not null, foreign key, indexed |
-| `administrator_id`    | integer       | not null, foreign key, indexed |
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
 - `owner_id` references `users`
 - index on `owner_id`
-- `administrator_id` references `users`
-- index on `administrator_id`
 - `channel_id` references `channels`
 - index on `channel_id`
-- `user_id` references `users`
-- index on `user_id`
 
 # channels
 | Column Name           | Data Type     | Details                        |
@@ -49,18 +44,11 @@
 | `channel_name`        | string        | not null                       |
 | `server_id`           | integer       | not null, foreign key, indexed |
 | `owner_id`            | integer       | not null, foreign key, indexed |
-| `administrator_id`    | integer       | not null, foreign key, indexed |
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
 - `owner_id` references `users`
 - index on `owner_id`
-
-- `administrator_id` references `users`
-- index on `administrator_id`
-
-- `user_id` references `users`
-- index on `user_id`
 
 
 # members polymorphic associations
