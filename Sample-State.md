@@ -5,7 +5,7 @@ const state = {
       1: {
         id: 1,
         username: 'Captain America',
-        email: 'firstavenger@usa.gov'
+        email: 'firstavenger@avengers.io'
       }, 
       2: {
         id: 2,
