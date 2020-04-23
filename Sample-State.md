@@ -53,41 +53,35 @@ const state = {
         administrator_id: 2
       }
     }, 
-    members: {
+    channel_members: {
       1: {
         user_id: 1,
-        memberable_id: 1,
-        memberable_type: 'channels',
+        channel_id: 1,
         admin: false
       }, 
       2: {
         user_id: 2,
-        memberable_id: 1,
-        memberable_type: 'channels',
+        channel_id: 1,
         admin: false
       }, 
       3: {
         user_id: 3,
-        memberable_id: 1,
-        memberable_type: 'channels',
+        channel_id: 1,
         admin: false
       }, 
       4: {
         user_id: 4,
-        memberable_id: 1,
-        memberable_type: 'channels',
+        channel_id: 1,
         admin: true
       }, 
       5: {
         user_id: 5,
-        memberable_id: 1,
-        memberable_type: 'channels',
+        channel_id: 1,
         admin: true
       },
       6: {
         user_id: 2,
-        memberable_id: 2,
-        memberable_type: 'channels',
+        channel_id: 2,
         admin: true
       }
     },
