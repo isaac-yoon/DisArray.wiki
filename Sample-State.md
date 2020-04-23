@@ -32,7 +32,7 @@ const state = {
       }, 
       2: {
         id: 2,
-        server_name: 'Stark Industries Conference',
+        server_name: 'Stark Industries',
         owner_id: 2,
         administrator_id: 2
       }
@@ -47,7 +47,7 @@ const state = {
       }, 
       2: {
         id: 2,
-        channel_name: 'Public',
+        channel_name: 'General',
         server_id: 2,
         owner_id: 2,
         administrator_id: 2
