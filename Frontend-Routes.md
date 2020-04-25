@@ -1,5 +1,5 @@
 #### Components Tree:
-* - Root
+* Root
   - `App`
 
 
