@@ -1,13 +1,13 @@
 # DisArray
 
-# Minimal Viable Product Features
+## Minimal Viable Product Features
 1. Servers
 2. Channels within servers
 3. Live Chat
 4. Direct Messaging via private servers
 
 
-# users
+### users
 | Column Name           | Data Type     | Details                   |
 | --------------------- |:-------------:| -------------------------:|
 | `id`                  | integer       | not null, primary key     |
@@ -23,7 +23,7 @@
 - index on `session_token, unique: true`
 
 
-# servers
+### servers
 | Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
@@ -37,7 +37,7 @@
 - `channel_id` references `channels`
 - index on `channel_id`
 
-# channels
+### channels
 | Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
@@ -52,7 +52,7 @@
 - index on `server_id`
 
 
-# `users` joins `channels`
+### `users` joins `channels`
 | Column Name            | Data Type     | Details                        |
 | ---------------------- |:-------------:| ------------------------------:|
 | `id`                   | integer       | not null, primary key          |
@@ -65,7 +65,7 @@
 - `channel_id` references `channels`
 - index on `channel_id`
 
-# channel messages
+### channel messages
 | Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
@@ -85,7 +85,7 @@
 - index on `user_id`
 
 
-# private messages
+### private messages
 | Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
