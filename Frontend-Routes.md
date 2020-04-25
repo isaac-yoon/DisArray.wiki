@@ -3,8 +3,8 @@
   - `App`
     - `Nav Bar`
     - `Servers`
-    - `Main Component`
-    - `Members Online Status`
+    - (main component goes here)
+    - `Online Status of members`
 
 
 
