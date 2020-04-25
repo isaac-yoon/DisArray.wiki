@@ -14,3 +14,8 @@
   - `Welcome Page`
     - `link to sign up`
     - `link to login`
+* `/login`
+  - `SessionForm`
+* `/signup`
+  - `SignUpForm`
+
