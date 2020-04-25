@@ -5,7 +5,10 @@
     - `Servers`
     - (main component goes here)
     - `Online Status of members`
+  - `Welcome Page`
 
 
 
 #### Routes:
+* `/`
+  - `Welcome Page`
