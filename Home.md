@@ -1,4 +1,4 @@
-Welcome to the DisArray wiki!
+# Welcome to the DisArray wiki!
 
 DisArray is a clone of Discord, a popular messaging app.
 
