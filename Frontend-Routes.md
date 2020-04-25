@@ -12,3 +12,5 @@
 #### Routes:
 * `/`
   - `Welcome Page`
+    - `link to sign up`
+    - `link to login`
