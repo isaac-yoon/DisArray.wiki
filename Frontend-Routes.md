@@ -1,6 +1,6 @@
 #### Components Tree:
-* Root..
-..* `App`
+* - Root
+  - `App`
 
 
 #### Routes:
