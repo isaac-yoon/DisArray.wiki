@@ -18,4 +18,9 @@
   - `SessionForm`
 * `/signup`
   - `SignUpForm`
-
+* `/channels/@me`
+  - ``
+* `/channels/:serverId/:channelId`
+  - ``
+* `/channels/@me/:userId`
+  - ``
