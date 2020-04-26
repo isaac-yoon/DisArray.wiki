@@ -13,7 +13,7 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
-### `user friend link`
+### `user user link`
 | Column Name           | Data Type     | Details                   |
 | --------------------- |:-------------:| -------------------------:|
 | `id`                  | integer       | not null, primary key     |
