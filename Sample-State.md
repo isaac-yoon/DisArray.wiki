@@ -22,7 +22,7 @@ const state = {
                          username: 'Black Widow',
                          email: 'blackwidow@avengers.io'
                        }, 
-                      },
+          },
 		servers: {
       1: {
         id: 1,
