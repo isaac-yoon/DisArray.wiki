@@ -1,29 +1,29 @@
 ```javascript
 const state = {
-          entities: {
-               users: {
-                    1: {
-                         id: 1,
-                         username: 'Captain America',
-                         email: 'firstavenger@avengers.io'
-                       }, 
-                    2: {
-                         id: 2,
-                         username: 'Iron Man',
-                         email: 'tstark@starkindustries.io'
-                       }, 
-                    3: {
-                         id: 3,
-                         username: 'Hulk',
-                         email: 'hulkSMASH@avengers.io'
-                       },
-                    4: {
-                         id: 4,
-                         username: 'Black Widow',
-                         email: 'blackwidow@avengers.io'
-                       }, 
-          },
-		servers: {
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: 'Captain America',
+        email: 'firstavenger@avengers.io'
+      }, 
+      2: {
+        id: 2,
+        username: 'Iron Man',
+        email: 'tstark@starkindustries.io'
+      }, 
+      3: {
+        id: 3,
+        username: 'Hulk',
+        email: 'hulkSMASH@avengers.io'
+      },
+      4: {
+        id: 4,
+        username: 'Black Widow',
+        email: 'blackwidow@avengers.io'
+      }, 
+    },
+    servers: {
       1: {
         id: 1,
         server_name: 'Avengers',
@@ -43,14 +43,12 @@ const state = {
         channel_name: 'General',
         server_id: 1,
         owner_id: 2,
-        administrator_id: 4,
       }, 
       2: {
         id: 2,
         channel_name: 'General',
         server_id: 2,
         owner_id: 2,
-        administrator_id: 2
       }
     }, 
     channel_members: {
