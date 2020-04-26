@@ -13,10 +13,10 @@
 * `POST /api/session` - login user
 * `DELETE /api/session` - logout user
 
-#### Servers
+#### servers
 
-#### Channels
+#### channels
 
-#### Messages
+#### messages
 
-#### Direct Messages
+#### direct messages
