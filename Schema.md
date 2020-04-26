@@ -85,7 +85,7 @@
 - index on `user_id`
 
 
-### private messages
+### direct messages
 | Column Name           | Data Type     | Details                        |
 | --------------------- |:-------------:| ------------------------------:|
 | `id`                  | integer       | not null, primary key          |
