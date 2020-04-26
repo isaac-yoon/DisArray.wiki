@@ -19,4 +19,4 @@
 
 #### Messages
 
-#### Private Messages
+#### Direct Messages
