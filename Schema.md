@@ -6,6 +6,9 @@
 3. Live Chat
 4. Direct Messaging via private servers
 
+### Bonus Features
+1. Friends
+
 
 ### users
 | Column Name           | Data Type     | Details                   |
@@ -22,6 +25,17 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
+### friends
+| Column Name           | Data Type     | Details                   |
+| --------------------- |:-------------:| -------------------------:|
+| `id`                  | integer       | not null, primary key     |
+| `user_id_1`           | integer       | not null, indexed, unique |
+| `user_id_2`           | integer       | not null, indexed, unique |
+| `created_at`          | datetime      | not null                  |
+| `updated_at`          | datetime      | not null                  |
+- index on `[user_id_1, user_id_2]`, unique: true
+- `user_id_1` references `User`
+- `user_id_2` references `User`
 
 ### servers
 | Column Name           | Data Type     | Details                        |
