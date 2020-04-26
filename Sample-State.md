@@ -1,5 +1,5 @@
 ```javascript
-const sampleState = {
+let sampleState = {
   entities: {
     users: {
       1: {
