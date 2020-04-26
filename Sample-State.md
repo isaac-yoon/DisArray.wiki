@@ -7,22 +7,22 @@ const state = {
                          username: 'Captain America',
                          email: 'firstavenger@avengers.io'
                        }, 
-      2: {
-        id: 2,
-        username: 'Iron Man',
-        email: 'tstark@starkindustries.io'
-      }, 
-      3: {
-        id: 3,
-        username: 'Hulk',
-        email: 'hulkSMASH@avengers.io'
-      },
-      4: {
-        id: 4,
-        username: 'Black Widow',
-        email: 'blackwidow@avengers.io'
-      }, 
-    },
+                    2: {
+                         id: 2,
+                         username: 'Iron Man',
+                         email: 'tstark@starkindustries.io'
+                       }, 
+                    3: {
+                         id: 3,
+                         username: 'Hulk',
+                         email: 'hulkSMASH@avengers.io'
+                       },
+                    4: {
+                         id: 4,
+                         username: 'Black Widow',
+                         email: 'blackwidow@avengers.io'
+                       }, 
+                      },
 		servers: {
       1: {
         id: 1,
