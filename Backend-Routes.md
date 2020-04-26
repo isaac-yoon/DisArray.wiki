@@ -32,6 +32,6 @@
 * `POST /api/channelMessages` - posts a message on channel
 * `GET /api/channelMessages` - gets all of a channel's messages
 
-#### `direct messages`
+#### `directMessages`
 * `POST /api/directMessages` - sends a message to another user
 * `GET /api/directMessages` - gets all of the messages between two users
