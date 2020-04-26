@@ -13,26 +13,25 @@
   - `PATCH /api/users/:userId` - edit an existing user
   - `DELETE /api/users/:userId` - delete an existing user
 
-#### session
+#### `session`
 * `POST /api/session` - login user
 * `DELETE /api/session` - logout user
 
-#### servers
+#### `servers`
 * `POST /api/servers` - create a server
 * `DELETE /api/servers/:serverId` - destroy a server
 * `GET` /api/servers` - gets all servers
 * `GET` /api/servers/:serverId - gets a server by serverId
 
-#### channels
+#### `channels`
 * `POST /api/channels` - create a channel
 * `DELETE /api/channels/:channelId` - destroys a channel
 * `PATCH /api/channels/:channelId` - edits a channel (eg. `channelName`)
 
-#### channelMessages
+#### `channelMessages`
 * `POST /api/channelMessages` - posts a message on channel
 * `GET /api/channelMessages` - gets all of a channel's messages
 
-#### direct messages
+#### `direct messages`
 * `POST /api/directMessages` - sends a message to another user
 * `GET /api/directMessages` - gets all of the messages between two users
-
