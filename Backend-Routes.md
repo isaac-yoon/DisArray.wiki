@@ -20,8 +20,8 @@
 #### `servers`
 * `POST /api/servers` - create a server
 * `DELETE /api/servers/:server_id` - destroy a server
-* `GET` /api/servers` - gets all servers
-* `GET` /api/servers/:server_id - gets a server by server_id
+* `GET /api/servers` - gets all servers
+* `GET /api/servers/:server_id` - gets a server by server_id
 
 #### `channels`
 * `POST /api/channels` - create a channel
