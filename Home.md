@@ -1,7 +1,7 @@
 # Welcome to the DisArray wiki!
 
 DisArray is a clone of Discord, a popular messaging app.
-- [Link to Live Site](https://github.com/isaac-yoon/DisArray/wiki/Home)
+- [Placeholder Link to Live Site](https://github.com/isaac-yoon/DisArray/wiki/Home)
 
 ---
 ### Design Documents
