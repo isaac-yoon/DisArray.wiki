@@ -2,9 +2,7 @@
 * `Root`
   - `App`
     - `Nav Bar`
-    - `Servers`
     - (main component goes here)
-    - `Online Status of members`
   - `Welcome Page`
 
 
@@ -19,8 +17,13 @@
 * `/signup`
   - `SignUpForm`
 * `/channels/@me`
-  - ``
+  - `Friends Bar`
+    - `Direct Messages`
+  - `Friends Nav Bar` to see online friends, all friends, pending friends, blocked friends, and an add friend button
+  - 'component' that renders content depending on which tab is clicked above
 * `/channels/:serverId/:channelId`
-  - ``
+  - `server`
+  - `channel`
+  - `online/offline members`
 * `/channels/@me/:userId`
-  - ``
+  - `Direct Messages` with user specified by id
