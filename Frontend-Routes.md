@@ -3,12 +3,11 @@
   - `App`
     - `Nav Bar`
     - (main component goes here)
-  - `Welcome Page`
 
 
 
 #### Routes:
-* `/`
+* `/splash`
   - `Welcome Page`
     - `link to sign up`
     - `link to login`
