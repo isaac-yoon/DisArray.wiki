@@ -17,7 +17,7 @@
 * `/channels/:serverId/:channelId`
   - `server`
   - `channel`
-    - `channel messages`
+    - `Channel Messages`
   - `online/offline members`
 * `/channels/@me/:userId`
   - `Direct Messages` with user specified by id
