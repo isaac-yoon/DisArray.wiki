@@ -54,7 +54,7 @@
 - index on `server_id`
 
 
-### `users channls link`
+### `users channels link`
 | Column Name            | Data Type     | Details                        |
 | ---------------------- |:-------------:| ------------------------------:|
 | `id`                   | integer       | not null, primary key          |
