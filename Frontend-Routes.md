@@ -8,9 +8,7 @@
 
 #### Routes:
 * `/splash`
-  - `Welcome Page`
-    - `link to sign up`
-    - `link to login`
+  - `Splash`
 * `/login`
   - `SessionForm`
 * `/signup`
