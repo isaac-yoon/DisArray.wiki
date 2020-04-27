@@ -6,7 +6,7 @@
 #### `users`
 * Custom Routes
   - `GET /api/users/current_user` - get current user's info
-  - `GET /api/users/find/{username}` - finds a user by username
+  - `GET /api/users/find/:username` - finds a user by username
 
 * Restful Routes
   - `POST /api/users` - sign up a new user
