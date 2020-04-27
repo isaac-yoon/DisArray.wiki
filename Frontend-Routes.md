@@ -7,12 +7,8 @@
 
 
 #### Routes:
-* `/splash`
+* `/`
   - `Splash`
-* `/login`
-  - `SessionForm`
-* `/signup`
-  - `SignUpForm`
 * `/channels/@me`
   - `Friends Bar`
     - `Direct Messages`
