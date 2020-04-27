@@ -49,35 +49,35 @@ let sampleState = {
         ownerId: 2,
       }
     }, 
-    channelMembers: {
+    serverMembers: {
       1: {
         userId: 1,
-        channelId: 1,
+        serverId: 1,
         admin: false
       }, 
       2: {
         userId: 2,
-        channelId: 1,
+        serverId: 1,
         admin: false
       }, 
       3: {
         userId: 3,
-        channelId: 1,
+        serverId: 1,
         admin: false
       }, 
       4: {
         userId: 4,
-        channelId: 1,
+        serverId: 1,
         admin: true
       }, 
       5: {
         userId: 5,
-        channelId: 1,
+        serverId: 1,
         admin: true
       },
       6: {
         userId: 2,
-        channelId: 2,
+        serverId: 2,
         admin: true
       }
     },
