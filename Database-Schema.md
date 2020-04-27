@@ -13,7 +13,7 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
-### `user user link`
+### `user_user_links`
 | Column Name           | Data Type     | Details                   |
 | --------------------- |:-------------:| -------------------------:|
 | `id`                  | integer       | not null, primary key     |
@@ -54,18 +54,18 @@
 - index on `server_id`
 
 
-### `users channels link`
+### `users_servers_links`
 | Column Name            | Data Type     | Details                        |
 | ---------------------- |:-------------:| ------------------------------:|
 | `id`                   | integer       | not null, primary key          |
 | `user_id`              | integer       | not null, foreign key          |
-| `channel_id`           | integer       | not null, foreign key          |
+| `server_id`           | integer       | not null, foreign key          |
 | `admin`                | boolean       | not null                       |
 
 - `user_id` references `users`
 - index on `user_id`
-- `channel_id` references `channels`
-- index on `channel_id`
+- `server_id` references `servers`
+- index on `server_id`
 
 ### `channel_messages`
 | Column Name           | Data Type     | Details                        |
