@@ -22,6 +22,7 @@
 * `DELETE /api/servers/:server_id` - destroy a server
 * `GET /api/servers` - gets all servers
 * `GET /api/servers/:server_id` - gets a server by server_id
+* `PATCH /api/servers/:server_id` - edits a server
 
 #### `channels`
 * `POST /api/channels` - create a channel
