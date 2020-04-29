@@ -36,8 +36,7 @@
 
 - `owner_id` references `users`
 - index on `owner_id`
-- `channel_id` references `channels`
-- index on `channel_id`
+
 
 ### `channels`
 | Column Name           | Data Type     | Details                        |
