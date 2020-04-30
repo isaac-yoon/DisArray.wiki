@@ -47,8 +47,6 @@
 | `created_at`          | datetime      | not null                       |
 | `updated_at`          | datetime      | not null                       |
 
-- `owner_id` references `users`
-- index on `owner_id`
 - `server_id` references `servers`
 - index on `server_id`
 
