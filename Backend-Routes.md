@@ -25,6 +25,7 @@
 * `PATCH /api/servers/:server_id` - edits a server
 
 #### `channels`
+* `GET /api/channels` - gets all channels
 * `POST /api/channels` - create a channel
 * `DELETE /api/channels/:channel_id` - destroys a channel
 * `PATCH /api/channels/:channel_id` - edits a channel (eg. `channel_name`)
