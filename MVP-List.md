@@ -15,7 +15,7 @@
 
 2. Hosting on Heroku (04/29/2020)
 
-3. Servers (04/30/2018, 2 days)
+3. Servers (04/30/2020, 2 days)
 - logged in users can see servers in nav bar
 - logged in users can create new servers
 - logged in users can edit server info
