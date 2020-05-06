@@ -76,12 +76,8 @@
 
 - `author_id` references `users`
 - index on `author_id`
-- `administrator_id` references `users`
-- index on `administrator_id`
 - `channel_id` references `channels`
 - index on `channel_id`
-- `user_id` references `users`
-- index on `user_id`
 
 
 ### `direct_messages`
